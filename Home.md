@@ -21,3 +21,19 @@ Practice repository for:
 ## ⚙️ Installation  
 ```bash
 git clone https://github.com/beebee1985/July4_Assignment_3.git
+
+cd July4_Assignment_3
+```
+Open `index.html` in your browser.
+
+## 🚀 Usage
+Just open the project and interact with simulated alerts.
+
+## 🤝 Contributing
+Pull requests welcome. Fork the repo and start contributing.
+
+## 🙏 Credits
+- [beebee1985](https://github.com/beebee1985)
+
+## 📜 License
+MIT
